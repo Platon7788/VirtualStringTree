@@ -1,0 +1,47 @@
+Supported Delphi version: RAD Studio 10.4 Sydney and higher
+Supported C++ Builder: 10.4 and higher
+Supported Windows: Windows 8 and higher
+
+
+Delphi / RAD Studio 10.4+ Installation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. Open the project group "Packages\RAD Studio 10.4+\VirtualTreeView.groupproj"
+2. Right click on root element "VirtualTreeView" and click "Build All"
+3. Right click on "VirtualTreesD*.bpl" and click "Install"
+4. Go to "Tools > Options > Language > Delphi Options > Library"
+5. Choose platform "Win32", click on "Library Path > [...]"
+   Browse to the "Packages\RAD Studio 10.4+\Win32\Release" folder of VirtualTreeView,
+   press "Choose Folder", "Add", "OK"
+6. Choose platform "Win64", click on "Library Path > [...]"
+   Browse to the "Packages\RAD Studio 10.4+\Win64\Release" folder of VirtualTreeView,
+   press "Choose Folder", "Add", "OK"
+7. Close the RAD Studio Options dialog by clicking "Save".
+
+
+C++ Builder 10.4+ Installation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. Open the project group for your version:
+   - C++ Builder 10.4: "Packages\CBuilder 10.4\VirtualTreesCR.cbproj"
+   - C++ Builder 11:   "Packages\CBuilder 11\VirtualTreesCR.cbproj"
+   - C++ Builder 12:   "Packages\CBuilder 12\VirtualTrees.groupproj"
+2. Build the runtime package (VirtualTreesCR), then install the design-time package (VirtualTreesCD)
+3. Go to "Tools > Options > Language > C++ Options > Paths and Directories"
+   a) Click "Library Path > [...]"
+      Browse to the "Source" folder of VirtualTreeView, press "OK", "Add", "OK"
+   b) Click "System Include path > [...]"
+      Browse to the "Source" folder of VirtualTreeView, press "OK", "Add", "OK"
+4. Close the RAD Studio Options dialog by clicking "Save".
+
+
+Troubleshooting
+~~~~~~~~~~~~~~~
+In case you experience any problems, delete all compiled files and rebuild:
+ - Delete all *.dcu, *.dcp, *.bpl files from Packages\RAD Studio 10.4+\Win32\ and Win64\
+ - Reopen the project group and Build All again
+
+For older RAD Studio versions (10.0 - 10.3), please use the original
+Virtual TreeView repository: https://github.com/JAM-Software/Virtual-TreeView
+
+
+For bug reports and suggestions:
+https://github.com/Platon7788/VirtualStringTree/issues

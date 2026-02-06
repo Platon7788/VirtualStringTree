@@ -1,0 +1,52 @@
+# Compiled output #
+*.dcu
+*.obj
+*.exe
+*.bpl
+*.bpi
+*.dcp
+*.rsm
+*.stat
+*.map
+*.d
+*.o
+*.a
+*.lib
+*.pch
+
+# Generated C++ headers #
+*.hpp
+
+# Backup files #
+*.~*
+*.bak
+*.Patch
+*.#00
+__recovery
+__history
+
+# IDE files #
+*.dproj.local
+*.groupproj.local
+*.identcache
+*.dsk
+*.tvsconfig
+*.otares
+*.drc
+*.rc
+*.local
+*.dsv
+*.skincfg
+
+# Platform output folders #
+**/Win32/
+**/Win64/
+**/Win64x/
+**/OSX32/
+
+# Claude AI session data #
+.claude/
+
+# Misc #
+nul
+VirtualTreeView.zip
